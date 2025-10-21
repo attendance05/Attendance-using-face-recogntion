@@ -1,0 +1,6 @@
+streamlit
+opencv-contrib-python
+face_recognition
+numpy
+pandas
+python-dotenv
